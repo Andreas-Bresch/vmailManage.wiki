@@ -8,8 +8,8 @@ Welcome to the vmailManage wiki!
 ![](https://www.ti-ing.de/vmailManage_screenshots/screenshot6.png)<br>
 
 
-The website is protected via .htaccess.
-The file .htpasswd should be generated (i.e. http://www.htaccesstools.com/htpasswd-generator/) and saved in /etc/apache2/
+The website is protected. You can configure the user/password under app/config/security.yml
+
 
 You have to modify app/config/parameters.yml and add your database login details.
 
