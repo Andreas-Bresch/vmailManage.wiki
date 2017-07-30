@@ -1,6 +1,6 @@
 # Welcome to the vmailManage wiki!
 ## Installation guide
-[install howto](saf)
+[install howto](Install-this-projekt-on-your-server)
 
 ## Some pictures
 ![](https://www.ti-ing.de/vmailManage_screenshots/screenshot1.png)<br>
