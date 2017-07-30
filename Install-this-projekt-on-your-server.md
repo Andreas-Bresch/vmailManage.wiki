@@ -33,9 +33,9 @@
                                     `password: ***`  
                                     `roles: 'ROLE_ADMIN'`  
 
-### Ggf. Cache löschen:
+### Ggf. Cache löschen
 `php bin/console cache:clear --no-warmup --env=prod`  
 
-### Das Webfrontend ist nun unter der folgenden Adresse zu erreichen:
+### Das Webfrontend kann nun aufgerufen werden
 https://mysystems.tld/vmailManage/web/
 
