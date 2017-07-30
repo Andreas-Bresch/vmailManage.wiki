@@ -3,13 +3,13 @@
 (vgl. https://symfony.com/doc/current/setup.html)
 
 ## PHP7 installieren
-`apt-get install php7.0`
+`apt-get install php7.0`  
 
 ## Symphony installieren
-`mkdir -p /usr/local/bin`
-`apt-get install curl`
-`curl -LsS https://symfony.com/installer -o /usr/local/bin/symfony`
-`chmod a+x /usr/local/bin/symfony`
+`mkdir -p /usr/local/bin`  
+`apt-get install curl`  
+`curl -LsS https://symfony.com/installer -o /usr/local/bin/symfony`  
+`chmod a+x /usr/local/bin/symfony`  
 
 ## Symfony projekt von github installieren
 ### Projekt herunterladen
