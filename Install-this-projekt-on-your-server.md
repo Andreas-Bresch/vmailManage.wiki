@@ -13,26 +13,28 @@
 
 ## Symfony projekt von github installieren
 ### Projekt herunterladen
-`cd /var/www/html/`
-`git clone https://github.com/Andreas-Bresch/vmailManage vmailManage`
+`cd /var/www/html/`  
+`git clone https://github.com/Andreas-Bresch/vmailManage vmailManage`  
+
 ### Projektabhängigkeiten installieren
-`cd vmailManage/`
-`composer install --no-interaction`
+`cd vmailManage/`  
+`composer install --no-interaction`  
 
 ### Gegebenenfalls Rechte anpassen
-`chown -R www-data:www-data *`
+`chown -R www-data:www-data *`  
 
 ### Zugansdaten für die Datenbank anpassen
-`vim app/config/parameters.yml`
+`vim app/config/parameters.yml`  
 
 ### Zugangsdaten zur Webseite anpassen:
-`vim app/config/security.yml`
-`users:`
-                                `andy:`
-                                    `password: ***`
-                                    `roles: 'ROLE_ADMIN'`
+`vim app/config/security.yml`  
+`users:`  
+                                `andy:`  
+                                    `password: ***`  
+                                    `roles: 'ROLE_ADMIN'`  
+
 ### Ggf. Cache löschen:
-`php bin/console cache:clear --no-warmup --env=prod`
+`php bin/console cache:clear --no-warmup --env=prod`  
 
 ### Das Webfrontend ist nun unter der folgenden Adresse zu erreichen:
 https://mysystems.tld/vmailManage/web/
