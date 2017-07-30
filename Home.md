@@ -1,5 +1,8 @@
-Welcome to the vmailManage wiki!
+# Welcome to the vmailManage wiki!
+## Installation guide
+[install howto](saf)
 
+## Some pictures
 ![](https://www.ti-ing.de/vmailManage_screenshots/screenshot1.png)<br>
 ![](https://www.ti-ing.de/vmailManage_screenshots/screenshot5.png)<br>
 ![](https://www.ti-ing.de/vmailManage_screenshots/screenshot2.png)<br>
@@ -7,9 +10,10 @@ Welcome to the vmailManage wiki!
 ![](https://www.ti-ing.de/vmailManage_screenshots/screenshot3_.png)<br>
 ![](https://www.ti-ing.de/vmailManage_screenshots/screenshot6.png)<br>
 
+## Importend Informations
 
-The website is protected. 
+### The website is protected. 
 You can configure the user/password under app/config/security.yml
-
+### Database access
 You have to modify app/config/parameters.yml and add your database login details.
 
