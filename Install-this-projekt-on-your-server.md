@@ -26,12 +26,33 @@
 ### Zugansdaten für die Datenbank anpassen
 `vim app/config/parameters.yml`  
 
-### Zugangsdaten zur Webseite anpassen:
-`vim app/config/security.yml`  
-`users:`  
-                                `andy:`  
-                                    `password: ***`  
-                                    `roles: 'ROLE_ADMIN'`  
+also in etwa so:
+
+    parameters:  
+    database_host: 'localhost'  
+    database_port: '3306'  
+    database_name: 'vmail'  
+    database_user: 'vmail'  
+    database_password: '*****'  
+    mailer_transport: smtp  
+    mailer_host: 127.0.0.1  
+    mailer_user: null  
+    mailer_password: null  
+    secret: ****  
+
+hier sollten die gleichen Parameter stehen, wie sie unter
+`/etc/amavis/conf.d/50-user`
+angegeben sind:
+
+`@lookup_sql_dsn = ( ['DBI:mysql:database=vmail;host=127.0.0.1;port=3306', 'vmail', 'vmaildbpass']`
+
+### Zugangsdaten zur Webseite anpassen, also hier beispielsweise für einen WebFrontend-Benutzer "andy":
+`vim app/config/security.yml` 
+
+    users:  
+        andy:  
+            password: ***  
+            roles: 'ROLE_ADMIN'  
 
 ### Ggf. Cache löschen
 `php bin/console cache:clear --no-warmup --env=prod`  
