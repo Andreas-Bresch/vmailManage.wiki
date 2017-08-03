@@ -29,16 +29,16 @@
 also in etwa so:
 
     parameters:  
-    database_host: 'localhost'  
-    database_port: '3306'  
-    database_name: 'vmail'  
-    database_user: 'vmail'  
-    database_password: '*****'  
-    mailer_transport: smtp  
-    mailer_host: 127.0.0.1  
-    mailer_user: null  
-    mailer_password: null  
-    secret: ****  
+        database_host: 'localhost'  
+        database_port: '3306'  
+        database_name: 'vmail'  
+        database_user: 'vmail'  
+        database_password: '*****'  
+        mailer_transport: smtp  
+        mailer_host: 127.0.0.1  
+        mailer_user: null  
+        mailer_password: null  
+        secret: ****  
 
 hier sollten die gleichen Parameter stehen, wie sie unter
 `/etc/amavis/conf.d/50-user`
