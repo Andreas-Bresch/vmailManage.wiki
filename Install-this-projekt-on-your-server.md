@@ -2,6 +2,12 @@
 
 (vgl. https://symfony.com/doc/current/setup.html)
 
+## Apache .htaccess
+Apache muss .htaccess berücksichtigen
+
+vim /etc/apache2/apache2.conf
+"AllowOverride None" to "AllowOverride All" for the directory of the webinterface.
+
 ## PHP7 installieren
 `apt-get install php7.0`  
 
@@ -59,4 +65,3 @@ angegeben sind:
 
 ### Das Webfrontend kann nun aufgerufen werden
 https://mysystems.tld/vmailManage/web/
-
