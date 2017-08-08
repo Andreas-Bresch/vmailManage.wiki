@@ -5,7 +5,7 @@
 ## Apache .htaccess
 Apache muss .htaccess berücksichtigen
 
-vim /etc/apache2/apache2.conf
+`vim /etc/apache2/apache2.conf`  
 "AllowOverride None" to "AllowOverride All" for the directory of the webinterface.
 
 ## PHP7 installieren
