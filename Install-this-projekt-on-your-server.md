@@ -11,6 +11,8 @@ Apache muss .htaccess berücksichtigen
 ## PHP7 installieren
 `apt-get install php7.0`  
 
+Eventuell müssen php7.0-xml und php7.0-pdo-mysql noch installiert werden.
+
 ## Symphony installieren
 `mkdir -p /usr/local/bin`  
 `apt-get install curl`  
