@@ -31,6 +31,10 @@ Eventuell müssen php7.0-xml und php7.0-pdo-mysql noch installiert werden.
 ### Gegebenenfalls Rechte anpassen
 `chown -R www-data:www-data *`  
 
+### Test
+Bevor die Zugangsdaten eingegeben werden, kurz testen, ob die Regeln der .htaccess greifen (und nicht der Verzeichnisbaum angezeigt wird)
+https://mysystems.tld/vmailManage/web/
+
 ### Zugansdaten für die Datenbank anpassen
 `vim app/config/parameters.yml`  
 
