@@ -3,7 +3,7 @@
 (vgl. https://symfony.com/doc/current/setup.html)
 
 ## PHP 7 installieren
-`apt-get install php7.0 php7.0-mysql php7.0-xml`
+`apt-get install php7.0 php7.0-mysql php7.0-xml php7.0-opcache php-apcu`
 
 ## Apache installieren
 `apt-get install apache2 libapache2-mod-php7.0`  
@@ -19,6 +19,7 @@ SSL und Rewrite unterstützen
 Seiten ohne Index verbieten, überschreiben der Konfiguration durch .htaccess erlauben  
 
 `vim /etc/apache2/apache2.conf`  
+
     <Directory /var/www/html/vmailManage/>
         Options -Indexes +FollowSymLinks
         AllowOverride All
