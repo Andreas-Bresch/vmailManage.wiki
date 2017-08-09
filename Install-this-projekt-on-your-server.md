@@ -22,7 +22,7 @@ Seiten ohne Index verbieten, überschreiben der Konfiguration durch .htaccess er
     <Directory /var/www/html/vmailManage/>
         Options -Indexes +FollowSymLinks
         AllowOverride All
-        Require Require all granted
+        Require all granted
     </Directory>
 
 Apache neu laden:  
