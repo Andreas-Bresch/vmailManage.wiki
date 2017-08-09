@@ -9,7 +9,6 @@
 `apt-get install apache2 libapache2-mod-php7.0`  
 
 ### SSL und Rewrite aktivieren
-SSL und Rewrite unterstützen  
 
 `a2enmod ssl`  
 `a2ensite default-ssl`  
