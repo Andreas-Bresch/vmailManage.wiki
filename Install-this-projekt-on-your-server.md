@@ -2,16 +2,34 @@
 
 (vgl. https://symfony.com/doc/current/setup.html)
 
-## Apache .htaccess
-Apache muss .htaccess berücksichtigen
+## PHP 7 installieren
+'apt-get install php7.0 php7.0-mysql php7.0-xml'
 
-`vim /etc/apache2/apache2.conf`  
-"AllowOverride None" to "AllowOverride All" for the directory of the webinterface.
+## Apache installieren
+'apt-get install apache2 libapache2-mod-php7.0'  
 
-## PHP7 installieren
-`apt-get install php7.0`  
+### SSL und Rewrite aktivieren
+SSL und Rewrite unterstützen  
 
-Eventuell müssen php7.0-xml und php7.0-pdo-mysql noch installiert werden.
+'a2enmod ssl'  
+'a2ensite default-ssl'  
+'a2enmod rewrite'  
+
+### Apache konfigurieren
+Seiten ohne Index verbieten, überschreiben der Konfiguration durch .htaccess erlauben  
+
+'vim /etc/apache2/apache2.conf'  
+    <Directory /var/www/html/vmailManage/>
+        Options -Indexes +FollowSymLinks
+        AllowOverride All
+        Require Require all granted
+    </Directory>
+
+Apache neu laden:  
+'service apache2 reload'  
+
+## Unzip und Composer installieren
+'apt-get install unzip composer'  
 
 ## Symphony installieren
 `mkdir -p /usr/local/bin`  
