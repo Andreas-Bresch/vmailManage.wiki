@@ -1,4 +1,4 @@
-# Hier ist eine kleine Anleitung um das Webinterface auf dem eigenen Server (Ubuntu Server 16.04) zu installieren:
+# Hier ist eine Anleitung um das Webinterface auf dem eigenen Server (Ubuntu Server 16.04) zu installieren:
 
 (vgl. https://symfony.com/doc/current/setup.html)
 
@@ -89,3 +89,6 @@ angegeben sind:
 
 ### Das Webfrontend kann nun aufgerufen werden
 https://mysystems.tld/vmailManage/web/
+
+# Mitmachen
+Wenn Du Anmerkungen/Verbesserungsvorschläge hast, dann schreib mich an :D
