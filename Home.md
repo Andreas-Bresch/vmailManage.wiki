@@ -1,6 +1,6 @@
 # Welcome to the vmailManage wiki!
 ## Installation guide
-You will find the install how-to [here](Install-this-projekt-on-your-server)
+You will find the install how-to [here](Install-this-projekt-on-your-server) (german)
 
 ## Some pictures
 ![](https://www.ti-ing.de/vmailManage_screenshots/screenshot1.png)<br>
