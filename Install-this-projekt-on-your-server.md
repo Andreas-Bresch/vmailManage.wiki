@@ -15,7 +15,7 @@
 `a2enmod rewrite`  
 
 ### Apache konfigurieren
-Seiten ohne Index verbieten, überschreiben der Konfiguration durch .htaccess erlauben  
+Ordner ohne Index nicht anzeigen, überschreiben der Konfiguration durch .htaccess erlauben  
 
 `vim /etc/apache2/apache2.conf`  
 
