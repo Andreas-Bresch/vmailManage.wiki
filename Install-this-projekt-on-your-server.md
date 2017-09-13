@@ -1,4 +1,4 @@
-# Hier ist eine Anleitung um das Webinterface auf dem eigenen Server (Ubuntu Server 16.04) zu installieren:
+# Hier ist eine Anleitung um das Webinterface auf dem eigenen Server (Ubuntu Server 16.04/Debian 9 Stretch) zu installieren:
 
 (vgl. https://symfony.com/doc/current/setup.html)
 
