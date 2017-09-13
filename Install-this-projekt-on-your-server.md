@@ -31,7 +31,7 @@ Apache neu laden:
 ## Unzip und Composer installieren
 `apt-get install unzip composer`  
 
-## Symphony installieren
+## Symfony installieren
 `mkdir -p /usr/local/bin`  
 `apt-get install curl`  
 `curl -LsS https://symfony.com/installer -o /usr/local/bin/symfony`  
