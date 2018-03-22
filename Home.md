@@ -17,6 +17,8 @@ You will find the install how-to [here](Install-this-projekt-on-your-server) (ge
 
 ![](https://www.ti-ing.de/vmailManage_screenshots/screenshot4.png)<br>
 
+_**Password: You can insert an unencrypted or an encrypted password. In case of unencrypted, it will be encrypt automatically.**_
+
 ***
 
 ![](https://www.ti-ing.de/vmailManage_screenshots/screenshot3_.png)<br>
